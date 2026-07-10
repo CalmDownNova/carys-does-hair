@@ -2,7 +2,7 @@
 
 One-page site for Carys, hair extension specialist in Plainfield / Joliet, Illinois. Booking happens through Instagram DM (@caryskdoeshair) — the site is the portfolio and price menu.
 
-Static HTML/CSS/JS, no build step. Deploy the folder as-is to Vercel, Netlify, or GitHub Pages.
+Static HTML/CSS/JS, no build step. **Live at [carys-does-hair.vercel.app](https://carys-does-hair.vercel.app)** — every push to `main` auto-deploys via Vercel.
 
 ## Run locally
 
