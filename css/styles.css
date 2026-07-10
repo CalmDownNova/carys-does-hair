@@ -172,10 +172,15 @@ h2 {
 
 .hero-sub {
   margin-top: 14px;
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 14px;
+  padding: 9px 20px;
+  background: rgba(250, 244, 240, 0.9);
+  border-radius: 999px;
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
 }
 .hero-sub .rule { display: block; width: 34px; height: 1px; background: #D8B9A8; }
 .hero-sub .sub-text {
@@ -462,7 +467,13 @@ h2 {
   white-space: nowrap;
 }
 
-.ig-strip-clip { overflow: hidden; margin-top: 32px; }
+.ig-strip-clip {
+  overflow: hidden;
+  margin-top: 32px;
+  max-width: 1040px;
+  margin-left: auto;
+  margin-right: auto;
+}
 
 .ig-strip {
   display: flex;
